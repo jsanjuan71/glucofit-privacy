@@ -5,30 +5,57 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prueba GlucoFit</title>
 <style>
-  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f7fb;color:#1c2a3a;margin:0;padding:24px;display:flex;justify-content:center}
-  main{max-width:460px;width:100%;background:#fff;border-radius:16px;padding:28px 24px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
-  h1{margin:0 0 4px;font-size:26px;color:#1769c2}
-  p{line-height:1.5}
-  .step{margin:22px 0 6px;font-weight:600}
-  a.btn{display:block;text-align:center;text-decoration:none;background:#1769c2;color:#fff;padding:14px;border-radius:12px;font-size:17px;font-weight:600;margin-top:8px}
-  a.btn.alt{background:#0f9d6e}
-  small{color:#5b6b7c}
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f7fb;color:#1c2a3a;margin:0;padding:14px}
+  main{max-width:480px;margin:0 auto}
+  .card{background:#fff;border-radius:16px;padding:20px 18px;margin-bottom:14px;box-shadow:0 1px 8px rgba(0,0,0,.07)}
+  h1{margin:0 0 6px;font-size:26px;color:#1769c2}
+  h2{margin:0 0 10px;font-size:18px}
+  .n{display:inline-block;background:#1769c2;color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;text-align:center;font-size:15px;margin-right:6px}
+  p{line-height:1.5;margin:8px 0}
+  a.btn{display:block;text-align:center;text-decoration:none;background:#1769c2;color:#fff;padding:16px;border-radius:12px;font-size:17px;font-weight:600;margin-top:10px}
+  a.btn.g{background:#0f9d6e}
+  a.btn.wa{background:#25d366;color:#08331c}
+  .fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .fotos img{width:100%;border-radius:10px;display:block}
+  .fotos a.dl{display:block;text-align:center;text-decoration:none;font-size:15px;font-weight:600;color:#1769c2;padding:10px 0}
+  small{color:#5b6b7c;display:block;text-align:center;margin-top:6px}
 </style>
 </head>
 <body>
 <main>
-  <h1>GlucoFit</h1>
-  <p>Gracias por ayudarme a probar la app durante 2 semanas. Solo necesitas un celular <b>Android</b> y tu <b>Gmail</b>. Usa el mismo correo en los dos pasos.</p>
+  <div class="card">
+    <h1>GlucoFit</h1>
+    <p>Gracias por ayudarme a probar la app durante 2 semanas. Necesitas un celular <b>Android</b> y tu <b>Gmail</b>. Usa el mismo correo en todos los pasos.</p>
+  </div>
 
-  <div class="step">Paso 1</div>
-  <a class="btn" href="https://groups.google.com/g/glucofit-testers">Unirme al grupo</a>
+  <div class="card">
+    <h2><span class="n">1</span>Únete al grupo</h2>
+    <a class="btn" href="https://groups.google.com/g/glucofit-testers">Unirme al grupo</a>
+  </div>
 
-  <div class="step">Paso 2</div>
-  <a class="btn alt" href="https://play.google.com/apps/testing/com.injsweb.glucofit">Hacerme tester</a>
+  <div class="card">
+    <h2><span class="n">2</span>Hazte tester</h2>
+    <a class="btn g" href="https://play.google.com/apps/testing/com.injsweb.glucofit">Hacerme tester</a>
+  </div>
 
-  <div class="step">Paso 3</div>
-  <p>Instala la app desde Play Store y déjala instalada 14 días. Con abrirla y registrar un par de lecturas es suficiente. Si no tienes glucómetro, te mando fotos de ejemplo (son datos de prueba).</p>
-  <p>Cuando la instales, respóndeme "listo".</p>
+  <div class="card">
+    <h2><span class="n">3</span>Avísame que ya te uniste</h2>
+    <p>Se abre WhatsApp con el mensaje listo. Solo escribe tu correo de Gmail al final y envíalo.</p>
+    <a class="btn wa" href="https://wa.me/523333831741?text=Hola%2C%20ya%20me%20un%C3%AD%20como%20tester%20de%20GlucoFit.%20Mi%20correo%20de%20Gmail%20es%3A%20">Avisar por WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <h2><span class="n">4</span>Instala y prueba</h2>
+    <p>Instala la app desde Play Store y déjala instalada 14 días. Con abrirla y registrar un par de lecturas es suficiente.</p>
+    <p><b>¿No tienes glucómetro?</b> Descarga estas fotos de ejemplo y súbelas en la app como si fueran tuyas. Son solo datos de prueba.</p>
+    <div class="fotos">
+      <div><img src="img/glucometro-1.jpg" alt="Glucómetro con lectura 183"><a class="dl" href="img/glucometro-1.jpg" download="glucometro-1.jpg">Descargar foto 1</a></div>
+      <div><img src="img/glucometro-2.jpg" alt="Glucómetro con lectura 151"><a class="dl" href="img/glucometro-2.jpg" download="glucometro-2.jpg">Descargar foto 2</a></div>
+    </div>
+    <a class="btn wa" href="https://wa.me/523333831741?text=Listo%2C%20ya%20instal%C3%A9%20GlucoFit%20desde%20Play%20Store.">Ya la instalé</a>
+  </div>
+
   <small>GlucoFit no sustituye la atención médica.</small>
 </main>
 </body>
